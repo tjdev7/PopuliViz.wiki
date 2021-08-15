@@ -18,8 +18,11 @@ PopuliVisular currently being hosted on [gh-pages](https://pages.github.com/)
 
 ### Tech Stack:
 
-* React for front end
-* gh pages for app deployment
+* **React** for front end
+* **gh pages** for app deployment
+* **Prettier** for code formatting
+* **Jest** for testing
+
 
 ### Data sources:
 
