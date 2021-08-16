@@ -21,8 +21,16 @@ PopuliVisular currently being hosted on [gh-pages](https://pages.github.com/)
 * **React** for front end
 * **gh pages** for app deployment
 * **Prettier** for code formatting
-* **Jest** for testing
+* **React testing library, Lighthouse and Lighthouse-CI** for testing and app audits
 
+### Testing software from Github used in project
+
+- Codeacy
+- Ossar
+- CSSLint
+- ESLint
+- Codacy
+- StyleLint
 
 ### Data sources:
 
